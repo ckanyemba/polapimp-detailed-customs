@@ -44,3 +44,12 @@ set `isExample` to `false` to remove the "Example prices" notice.
 6. Test one booking and one membership with Paystack test keys before switching to live keys.
 
 Server tests: `cd server && npm test`
+
+## Sample data
+
+    cd server
+    npm run seed              # add sample customers, bookings and memberships
+    npm run seed -- --clear   # remove them
+
+This uses the database in `server/.env`. Only sample records are changed, but sample bookings
+do take up time slots, so clear them before opening to customers.
